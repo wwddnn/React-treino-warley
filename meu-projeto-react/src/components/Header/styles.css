@@ -1,0 +1,24 @@
+header {
+  background-color: #8a8a8a;
+  height: 150px;
+  display: flex;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 25px;
+  color: var(--font-color-primary);
+}
+
+.header-container p {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--font-color-secondary);
+  cursor: pointer;
+}
+
+.header-container p {
+  font-size: 20px;
+}
